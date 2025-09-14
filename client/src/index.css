@@ -120,15 +120,11 @@
   transition: transform 0.1s ease;
 }
 
-.pixel:hover {
-  transform: scale(1.1);
-  z-index: 10;
-  position: relative;
-}
-
-@media (max-width: 768px) {
-  .pixel {
-    width: 10px !important;
-    height: 10px !important;
+/* Only apply hover effects on devices that support hovering */
+@media (hover: hover) {
+  .pixel:hover {
+    transform: scale(1.1);
+    z-index: 10;
+    position: relative;
   }
 }
